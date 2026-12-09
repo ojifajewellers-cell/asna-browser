@@ -1,0 +1,2 @@
+# asna-browser
+global
